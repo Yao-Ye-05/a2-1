@@ -1,0 +1,385 @@
+/*
+Author: Yao Ye
+Date: 9/10/2025
+File Name: styles.css
+*/
+body, header, nav, main, footer, h1, div, img, ul {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+body { /* Add the body selector */
+background-color: #2d9fdc; /* Set the background colour */
+} /* Closing brace for the body selector */
+img {
+     max-width: 100%;
+     display: block; 
+     width: 250px;
+    }
+    .course-img {
+ 
+    margin: 2% auto; 
+    
+    width: 300px; 
+    }
+
+header {position: -webkit-sticky; /*  */
+    position: sticky;
+    top: 0;
+    background-color: #2d9fdc; /*  */
+    height: 190px; /*  */
+}
+header img {
+    margin: 0 auto; /* */
+}
+nav { padding: 1%; 
+    margin-bottom: 1%;
+}
+   
+
+main {
+    clear: left; /* clears a float to the left */
+}
+nav ul { /* add the ul selector nested within a nav element */
+list-style-type: none; /* Remove the bullet marker */
+text-align: center; /* Align the unordered list to the right */
+}
+
+#weights, #cardio, #training {
+  margin: 0 2%; 
+}
+.round { 
+  border-radius: 8px;
+}
+
+
+
+/*Media Query for Tablet Viewport*/ @media screen and (min-width:630px){
+    .tablet-desktop { 
+    display: block; 
+  }
+    .mobile { 
+    display: none; 
+  }
+  header { 
+    position: static; 
+    padding-bottom: 2%; 
+}
+nav li { 
+    border-top: none; 
+    display: inline-block; 
+    border-right: 1px solid #fff; 
+}
+nav li:last-child { 
+    border-right: none; 
+}
+nav li a { 
+    padding: 0.1em 0.75em; 
+}
+}
+@media screen and (min-width: 769px){
+  header { 
+    width: 25%; 
+    float: left; 
+    padding-bottom: 0; 
+}
+nav ul { 
+    text-align: right; 
+} 
+nav li { 
+    border: none; 
+} 
+nav li a { 
+    padding: 0.5em 1em; 
+}
+main { 
+    clear: left; 
+} 
+main h1 { 
+    font-size: 1.8em; 
+}
+#weights, #cardio, #training {
+    width: 29%; 
+    float: left; 
+    margin: 0 2%; 
+} 
+#exercises { 
+    clear: left;
+}
+}
+
+/*#exercises { 
+  clear: left; 
+  border-top: 1px solid #000; 
+  border-bottom: 1px solid #000; 
+  background-color: #f2f2f2; 
+  padding: 1% 2%;
+}
+#exercises dt { 
+  font-weight: bold;}*/
+
+#exercises dd { 
+padding: 0.5% 1% 2% 0; 
+}
+
+#contact {text-align: center;
+}
+#contact a {color: #666600;
+            text-decoration: none;
+}
+
+nav li {
+    font-size: 1.5em; 
+    font-family:"Francois One", sans-serif; 
+    border-top: 1px solid #fff;
+}
+.francois-one-regular {
+  font-family: "Francois One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+nav li a {
+    display: block;
+    color: #fff;
+    text-align: center;
+    padding: 0.5em 1em;
+    text-decoration: none;}
+.mobile { 
+  display: block;
+} 
+.tablet-desktop { 
+  display: none;
+}
+main {clear: left;
+      background-color: #fff;
+      padding: 2%;
+      font-size: 1.15em;
+      font-family: "Roboto Slab", serif;
+}
+
+.hours { 
+  margin-left: 10%; 
+}
+
+.tel-link { 
+  background-color: #404040;
+  padding: 2%; 
+  margin: 0 auto;
+  width: 80%; 
+  text-align: center; 
+  border-radius: 5px;
+}
+.tel-link a { 
+  color: #fff; 
+  text-decoration: none;
+  font-size: 1.5em; 
+  display: block; 
+}
+
+.action { 
+    font-size: 1.35em; 
+    color: #666600;
+    font-weight: bold;
+}
+footer p { 
+font-size: 0.75em; 
+text-align: center; color: #fff;
+padding: 0 1em;
+}
+footer p a { 
+color: #fff; /* Sets the link colour */ 
+text-decoration: none; 
+}
+
+.discount-color {
+    color: rgb(13, 0, 255); 
+}
+
+.contact-btn-nav {
+    padding: 0; 
+    margin: 2% auto; 
+    width: 80%; 
+    text-align: center; 
+}
+.contact-btn-nav ul {
+    margin: 0;
+    padding: 0;
+    display: inline-block; 
+}
+.contact-btn-nav li {
+    border: none; 
+    margin: 0;
+}
+.contact-btn-nav a {
+    background-color: red; 
+    color: white !important; 
+    border-radius: 5px; 
+    padding: 0.2em 0.6em; 
+    font-size: 0.6em; 
+    transition: background-color 0.3s ease; 
+    display: block; 
+    text-align: center; 
+}
+
+.contact-btn-nav a:hover {
+    background-color: #d32f2f; 
+}
+
+.center-text {
+    text-align: center; 
+    margin: 2% 0; 
+    font-weight: 500; 
+}
+
+.services-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2%; 
+    justify-content: center;
+    padding: 2% 5%;
+}
+
+
+.service-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 2.5%;
+    width: 22%; 
+    min-width: 250px; 
+    margin-bottom: 2%;
+}
+
+
+.service-card h2 {
+    font-family: "Francois One", sans-serif;
+    font-size: 1.3em;
+    margin-bottom: 15px;
+    color: #333;
+    text-align: center; 
+}
+
+
+.service-card ul {
+    list-style-type: disc;
+    padding-left: 15%; 
+    font-family: "Roboto Slab", serif;
+    font-size: 0.8em;
+    line-height: 1.8;
+    color: #444;
+}
+
+
+@media screen and (max-width: 992px) {
+    .service-card {
+        width: 45%;
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+    .service-card {
+        width: 90%;
+    }
+}
+.team-title {
+    font-family: "Francois One", sans-serif;
+    font-size: 2em;
+    text-align: center;
+    margin: 4% 0;
+    color: #000;
+}
+
+.team-member {
+    display: flex;
+    flex-wrap: wrap; 
+    align-items: center;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    padding: 3%;
+    margin: 3% auto;
+    max-width: 90%; 
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08); 
+}
+
+.team-member h2 {
+    font-family: "Francois One", sans-serif;
+    font-size: 1.3em;
+    color: #333;
+    width: 100%; 
+    margin-bottom: 2%;
+    text-align: center;
+}
+
+
+.team-avatar {
+    width: 160px; 
+    height: auto; 
+    border: 3px solid #ddd; 
+    margin: 0 3% 2% 2%; 
+    flex: 0 0 auto; 
+    object-fit: cover; 
+    object-position: center;
+}
+
+
+.team-desc {
+    flex: 1; }
+
+
+.team-desc p {
+    font-family: "Roboto Slab", serif;
+    font-size: 1em;
+    line-height: 1.7;
+    color: #444;
+    padding: 0 1%;
+}
+
+
+@media screen and (min-width: 768px) and (max-width: 992px) {
+    .team-avatar {
+        width: 140px;
+        height: 140px;
+        margin: 0 2% 2% 1%;
+    }
+    .team-member h2 {
+        font-size: 1.2em;
+    }
+    .team-desc p {
+        font-size: 0.95em;
+    }
+}
+
+
+@media screen and (max-width: 767px) {
+    .team-member {
+        flex-direction: column; 
+        padding: 4%;
+    }
+    .team-avatar {
+        width: 150px;
+        height: 150px;
+        margin: 0 auto 3% auto; 
+    }
+    .team-desc p {
+        text-align: center; 
+        padding: 0 3%;
+    }
+}
+#logo-text {
+    display: block;
+    width: 100%;
+    text-align: center;
+    color: #fff;
+    font-family: "Francois One", sans-serif; 
+    font-size: 2.8em; 
+    font-weight: bold;
+    text-decoration: none;
+    padding: 0.6em 0; 
+    letter-spacing: 1px; 
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); 
+}
+
+
+
